@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "yourmod:your_block"
+        "recipes": "yourmod:your_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
