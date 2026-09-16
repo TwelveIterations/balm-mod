@@ -1,6 +1,6 @@
 [versions]
 # See https://maven.twelveiterations.com/service/rest/repository/browse/maven-public/net/blay09/mods/balm-common/
-balm = "26.3.0.1-SNAPSHOT"
+balm = "26.3.0.1"
 minecraft = "26.3"
 # See https://projects.neoforged.net/neoforged/neoform
 neoForm = "26.3-1"
